@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help &amp; User Guide | Digital Contact Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Site Navigation Header -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand" aria-label="Digital Contact Manager Home">
+        <img src="images/logo.svg" alt="ContactVault Logo" class="brand-icon">
+        <span>ContactVault<span class="brand-badge">Digital</span></span>
+      </a>
+
+      <!-- CSS-only Hamburger Menu Checkbox Hack -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span class="hamburger-line"></span>
+      </label>
+
+      <nav class="nav-menu" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="contacts.html" class="nav-link">Contacts</a></li>
+          <li><a href="add-contact.html" class="nav-link">Add Contact</a></li>
+          <li><a href="favrouite.html" class="nav-link">Favorite</a></li>
+          <li><a href="help.html" class="nav-link active" aria-current="page">Help</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a href="contacts.html" class="btn btn-outline btn-sm">Browse Directory</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="main-content">
+    <div class="container">
+
+      <!-- Breadcrumbs -->
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Dashboard</a>
+        <span class="breadcrumb-separator">/</span>
+        <span class="breadcrumb-current">Help &amp; User Guide</span>
+      </nav>
+
+      <!-- Page Header -->
+      <div class="page-header text-center">
+        <h1>Help &amp; User Knowledge Base</h1>
+        <p class="page-subtitle">Master your digital contact manager and leave paper diary friction behind forever.</p>
+      </div>
+
+      <!-- Step-by-Step Usage Guide (6-Step Grid) -->
+      <section aria-labelledby="guide-heading">
+        <div class="section-header">
+          <span class="section-tag">Step-by-Step Walkthrough</span>
+          <h2 id="guide-heading" class="section-title">How to Use ContactVault</h2>
+          <p class="section-description">A simple guide to transitioning from manual notebook entries to digital mastery.</p>
+        </div>
+
+        <div class="steps-grid">
+          <!-- Step 1 -->
+          <article class="step-card">
+            <span class="step-number">01</span>
+            <div class="step-icon" aria-hidden="true">&#127968;</div>
+            <h3 class="step-title">Dashboard Overview</h3>
+            <p class="step-desc">
+              Check the high-level metrics on the home dashboard to monitor your total contact count, starred favorites, recently added entries, and category allocations.
+            </p>
+          </article>
+
+          <!-- Step 2 -->
+          <article class="step-card">
+            <span class="step-number">02</span>
+            <div class="step-icon" aria-hidden="true">&#128100;</div>
+            <h3 class="step-title">Add a New Contact</h3>
+            <p class="step-desc">
+              Navigate to the "Add Contact" form. Fill in the required first name, last name, primary phone, and email. The system enforces standard telephone and email formats.
+            </p>
+          </article>
+
+          <!-- Step 3 -->
+          <article class="step-card">
+            <span class="step-number">03</span>
+            <div class="step-icon" aria-hidden="true">&#127991;</div>
+            <h3 class="step-title">Assign Categories</h3>
+            <p class="step-desc">
+              Classify each person under Family, Friends, Work, or Business. This enables 1-click category filtering on the directory page using zero-JavaScript CSS selectors.
+            </p>
+          </article>
+
+          <!-- Step 4 -->
+          <article class="step-card">
+            <span class="step-number">04</span>
+            <div class="step-icon" aria-hidden="true">&#128269;</div>
+            <h3 class="step-title">Search &amp; A-Z Quick Jump</h3>
+            <p class="step-desc">
+              In the All Contacts directory, type into the search bar or click any letter in the A-Z alphabet bar to instantly jump directly to that section without manual page flipping.
+            </p>
+          </article>
+
+          <!-- Step 5 -->
+          <article class="step-card">
+            <span class="step-number">05</span>
+            <div class="step-icon" aria-hidden="true">&#9998;</div>
+            <h3 class="step-title">Update Contact Details</h3>
+            <p class="step-desc">
+              When someone changes phone numbers or job titles, click "Edit" on their card. Update their information cleanly without creating ink scribbles or messy crossed-out lines.
+            </p>
+          </article>
+
+          <!-- Step 6 -->
+          <article class="step-card">
+            <span class="step-number">06</span>
+            <div class="step-icon" aria-hidden="true">&#128465;</div>
+            <h3 class="step-title">Safely Delete Records</h3>
+            <p class="step-desc">
+              To remove a contact, click "Delete". A pure CSS confirmation popup will appear asking for verification, preventing accidental deletions before purging the record.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Frequently Asked Questions Accordion (Pure HTML5 <details> and <summary>) -->
+      <section id="faq" aria-labelledby="faq-heading">
+        <div class="section-header">
+          <span class="section-tag">Got Questions?</span>
+          <h2 id="faq-heading" class="section-title">Frequently Asked Questions</h2>
+          <p class="section-description">Everything you need to know about migrating from your old paper address book.</p>
+        </div>
+
+        <div class="faq-container">
+
+          <!-- FAQ Item 1 -->
+          <details class="faq-item" open>
+            <summary class="faq-summary">
+              <span>How do I migrate my physical paper diary entries into this system?</span>
+            </summary>
+            <div class="faq-content">
+              <p>
+                We recommend starting with your most frequently called contacts and starred favorites. Click <strong>"+ Add Contact"</strong> in the main navigation, enter the name and phone number from your diary, assign a category (Family, Friends, Work, Business), and save. Within an hour, your most essential contacts will be accessible digitally.
+              </p>
+            </div>
+          </details>
+
+          <!-- FAQ Item 2 -->
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>How does category filtering work without any JavaScript?</span>
+            </summary>
+            <div class="faq-content">
+              <p>
+                ContactVault leverages the modern CSS3 <code>:has()</code> relational selector combined with hidden radio buttons. When you click a filter button like "Work", the underlying radio button is checked. The CSS rule <code>.contacts-view:has(#filter-work:checked) .contact-card:not([data-category="work"])</code> immediately hides all cards that do not belong to that category.
+              </p>
+            </div>
+          </details>
+
+          <!-- FAQ Item 3 -->
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>Can I call or email a contact directly from the website?</span>
+            </summary>
+            <div class="faq-content">
+              <p>
+                Yes! Every phone number uses standard HTML5 <code>tel:</code> hyperlinks (e.g. <code>href="tel:+15552345678"</code>), which triggers your smartphone dialer or computer calling app (such as FaceTime, Skype, or Phone Link). Similarly, email links use <code>mailto:</code> to open your default email client.
+              </p>
+            </div>
+          </details>
+
+          <!-- FAQ Item 4 -->
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>What happens if I try to enter a duplicate phone number?</span>
+            </summary>
+            <div class="faq-content">
+              <p>
+                In a physical diary, duplicate entries frequently happen because people get written down in multiple places. In ContactVault, our forms feature standardized input formatting and a duplicate prevention banner alert. In production systems with a database, duplicate primary numbers are blocked automatically.
+              </p>
+            </div>
+          </details>
+
+          <!-- FAQ Item 5 -->
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>How does the Delete Confirmation popup work without JavaScript?</span>
+            </summary>
+            <div class="faq-content">
+              <p>
+                The delete popup uses the CSS3 <code>:target</code> pseudo-class. When you click the "Delete" button, it links to <code>href="#delete-modal"</code>. When the browser URL matches this anchor, the modal receives the <code>:target</code> state and becomes visible with smooth CSS transitions. Clicking "Cancel" simply links back to <code>href="#"</code>, clearing the target.
+              </p>
+            </div>
+          </details>
+
+          <!-- FAQ Item 6 -->
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>Does this website work on mobile devices and small screens?</span>
+            </summary>
+            <div class="faq-content">
+              <p>
+                Absolutely. ContactVault is built with a responsive mobile-first architecture using CSS Grid, Flexbox, and media queries. On smaller screens, the desktop navigation automatically converts into a pure CSS hamburger menu using the checkbox hack.
+              </p>
+            </div>
+          </details>
+
+          <!-- FAQ Item 7 -->
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>Does this system require an internet connection or external servers?</span>
+            </summary>
+            <div class="faq-content">
+              <p>
+                No! The entire site is built using 100% self-contained HTML5 and CSS3. There are zero external CDN dependencies, zero external web font downloads, and zero third-party script trackers. You can double-click <code>index.html</code> right from your file system and it will work completely offline.
+              </p>
+            </div>
+          </details>
+
+        </div>
+      </section>
+
+      <!-- Quick Tips Card -->
+      <section class="form-card" aria-labelledby="tips-heading">
+        <h2 id="tips-heading" class="form-section-title">&#128161; Best Practices for Organizing Your Digital Contacts</h2>
+        <div class="form-grid single-col">
+          <p>
+            <strong>1. Always enter country and area codes:</strong> Consistent formatting like <code>+1 (555) 012-3456</code> guarantees click-to-call compatibility on all devices.
+          </p>
+          <p>
+            <strong>2. Take advantage of relationship notes:</strong> In a paper diary, notes get lost in small margin scribbles. In ContactVault, use the Notes field to document meeting context, birthdays, and relationship nuances.
+          </p>
+          <p>
+            <strong>3. Star your VIPs:</strong> Checking "Mark as Favorite" highlights key clients and immediate family members on your dashboard for fast access.
+          </p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand-title">
+            <img src="images/logo.svg" alt="ContactVault Logo" class="brand-icon">
+            <span>ContactVault</span>
+          </div>
+          <p class="footer-text">
+            Comprehensive help and guidance for transitioning from a manual diary to a centralized contact manager.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Quick Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Dashboard Home</a></li>
+            <li><a href="contacts.html">All Contacts Directory</a></li>
+            <li><a href="add-contact.html">Add New Contact</a></li>
+            <li><a href="about.html">System Objectives</a></li>
+            <li><a href="help.html">User Guide &amp; FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">FAQ Highlights</h3>
+          <ul class="footer-links">
+            <li><a href="#faq">Diary Migration Guide</a></li>
+            <li><a href="#faq">CSS-Only Filtering</a></li>
+            <li><a href="#faq">Click-to-Call Feature</a></li>
+            <li><a href="#faq">Delete Modals</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">System Reliability</h3>
+          <ul class="footer-feature-list">
+            <li>&#10003; <strong>Zero JS:</strong> No runtime crashes</li>
+            <li>&#10003; <strong>Pure CSS:</strong> Ultra-fast rendering</li>
+            <li>&#10003; <strong>Accessible:</strong> Native HTML5 tags</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Digital Contact Management System. Built with semantic HTML5 and pure CSS3.</p>
+        <p><a href="help.html">Privacy &amp; Data Safety</a> &bull; <a href="about.html">About the Project</a></p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
+

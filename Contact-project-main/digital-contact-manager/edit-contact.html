@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit Contact: Sarah Jenkins | Digital Contact Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Site Navigation Header -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand" aria-label="Digital Contact Manager Home">
+        <img src="images/logo.svg" alt="ContactVault Logo" class="brand-icon">
+        <span>ContactVault<span class="brand-badge">Digital</span></span>
+      </a>
+
+      <!-- CSS-only Hamburger Menu Checkbox Hack -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span class="hamburger-line"></span>
+      </label>
+
+      <nav class="nav-menu" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="contacts.html" class="nav-link">Contacts</a></li>
+          <li><a href="add-contact.html" class="nav-link">Add Contact</a></li>
+          <li><a href="favrouite.html" class="nav-link">Favorite</a></li>
+          <li><a href="help.html" class="nav-link">Help</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a href="contact-details.html" class="btn btn-outline btn-sm">&larr; Profile View</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="main-content">
+    <div class="container">
+
+      <!-- Breadcrumbs -->
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Dashboard</a>
+        <span class="breadcrumb-separator">/</span>
+        <a href="contacts.html">Contacts</a>
+        <span class="breadcrumb-separator">/</span>
+        <a href="contact-details.html">Sarah Jenkins</a>
+        <span class="breadcrumb-separator">/</span>
+        <span class="breadcrumb-current">Edit Contact</span>
+      </nav>
+
+      <!-- Form Card Container -->
+      <div class="form-card">
+        <div class="page-header">
+          <div class="page-header-row">
+            <div>
+              <h1>Edit Contact Record</h1>
+              <p class="page-subtitle">Modifying Record: <strong>Sarah Jenkins (#CNT-0104)</strong></p>
+            </div>
+            <div>
+              <span class="badge badge-work">Work Contact</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Alert Banner on Easy Updating -->
+        <aside class="alert alert-success" role="status">
+          <span class="alert-icon" aria-hidden="true">&#10003;</span>
+          <div>
+            <strong>Seamless Digital Updates:</strong>
+            <p>
+              In a paper diary, changing Sarah's phone number or company requires scribbling out the old text and ruining the page. In ContactVault, make your changes below and click Update to keep records spotless.
+            </p>
+          </div>
+        </aside>
+
+        <!-- Edit Contact Form with Pre-Filled Sample Data -->
+        <form method="POST" class="contact-form" id="form-handle">
+
+          <!-- Section 1: Basic Information -->
+          <h2 class="form-section-title">&#128100; Basic Information</h2>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="firstName" class="form-label">
+                <span>First Name <span class="required-star">*</span></span>
+                <span class="label-hint">Min 3 letters</span>
+              </label>
+              <input type="text" id="firstName" name="firstName" class="form-control" placeholder="e.g. Eleanor"
+                >
+              <span class="form-help-text d-none" id="alert-fname"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="lastName" class="form-label">
+                <span>Last Name <span class="required-star">*</span></span>
+                <span class="label-hint">Min 3 letters</span>
+              </label>
+              <input type="text" id="lastName" name="lastName" class="form-control" placeholder="e.g. Vance" 
+                >
+              <span class="form-help-text d-none" id="alert-lname"></span>
+            </div>
+          </div>
+
+          <!-- Section 2: Contact Communication Channels -->
+          <h2 class="form-section-title">&#128222; Communication Details</h2>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="primaryPhone" class="form-label">
+                <span>Primary Phone <span class="required-star">*</span></span>
+                <span class="label-hint">10 Digit Mobile number </span>
+              </label>
+              <input type="tel" id="primaryPhone" name="primaryPhone" class="form-control"
+                placeholder="+1 (555) 012-3456">
+              <span class="form-help-text d-none" id="number_alert"></span>
+            </div>
+
+            <!-- <div class="form-group">
+              <label for="altPhone" class="form-label">
+                <span>Alternate Phone</span>
+                <span class="label-hint">Optional</span>
+              </label>
+              <input type="tel" id="altPhone" name="altPhone" class="form-control" placeholder="+1 (555) 987-6543"
+                pattern="[0-9+() -]{7,20}">
+              <span class="form-help-text">Secondary office, home, or fax number</span>
+            </div> -->
+
+            <div class="form-group">
+              <label for="email" class="form-label">
+                <span>Email Address <span class="required-star">*</span></span>
+                <span class="label-hint">Valid email format</span>
+              </label>
+              <input type="text" id="email" name="email" class="form-control" placeholder="eleanor.vance@example.com"
+                required>
+              <span class="form-help-text d-none" id="email_alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="category" class="form-label">
+                <span>Category Group <span class="required-star">*</span></span>
+                <span class="label-hint">For filtering</span>
+              </label>
+              <select id="category" name="category" class="form-control">
+                <!-- <option value="" disabled selected>-- Select Contact Group --</option> -->
+                <option value="work">Work (Colleagues &amp; Teams)</option>
+                <option value="business">Business (Clients &amp; Partners)</option>
+                <option value="family">Family (Relatives &amp; Kin)</option>
+                <option value="friends">Friends (Personal Circle)</option>
+                <option value="other">Other (General Directory)</option>
+              </select>
+              <!-- <span class="form-help-text">Assigns classification tag in directory</span> -->
+            </div>
+          </div>
+
+          <!-- Section 3: Professional & Location Details -->
+          <!-- <h2 class="form-section-title">&#128188; Professional &amp; Location</h2>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="company" class="form-label">
+                <span>Company / Organization</span>
+                <span class="label-hint">Optional</span>
+              </label>
+              <input 
+                type="text" 
+                id="company" 
+                name="company" 
+                class="form-control" 
+                placeholder="e.g. Apex Global Solutions"
+              >
+              <span class="form-help-text">Employer or business entity name</span>
+            </div>
+
+            <div class="form-group">
+              <label for="jobTitle" class="form-label">
+                <span>Job Title / Role</span>
+                <span class="label-hint">Optional</span>
+              </label>
+              <input 
+                type="text" 
+                id="jobTitle" 
+                name="jobTitle" 
+                class="form-control" 
+                placeholder="e.g. Operations Director"
+              >
+              <span class="form-help-text">Position held or professional title</span>
+            </div>
+
+            <div class="form-group">
+              <label for="address" class="form-label">
+                <span>Street Address</span>
+                <span class="label-hint">Optional</span>
+              </label>
+              <input 
+                type="text" 
+                id="address" 
+                name="address" 
+                class="form-control" 
+                placeholder="e.g. 100 Pine Street, Suite 500"
+              >
+              <span class="form-help-text">Physical or mailing address</span>
+            </div>
+
+            <div class="form-group">
+              <label for="city" class="form-label">
+                <span>City &amp; State</span>
+                <span class="label-hint">Optional</span>
+              </label>
+              <input 
+                type="text" 
+                id="city" 
+                name="city" 
+                class="form-control" 
+                placeholder="e.g. San Francisco, CA"
+              >
+              <span class="form-help-text">Municipality and region</span>
+            </div>
+
+            <div class="form-group">
+              <label for="birthday" class="form-label">
+                <span>Birthday / Anniversary</span>
+                <span class="label-hint">Optional</span>
+              </label>
+              <input 
+                type="date" 
+                id="birthday" 
+                name="birthday" 
+                class="form-control"
+              >
+              <span class="form-help-text">Important calendar reminder date</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">
+                <span>Favorite Status</span>
+                <span class="label-hint">VIP Pin</span>
+              </label>
+              <label class="checkbox-card" for="isFavorite">
+                <input type="checkbox" id="isFavorite" name="isFavorite" class="custom-checkbox">
+                <span class="checkbox-text">
+                  <span class="checkbox-title">Mark as Starred Favorite</span>
+                  <span class="checkbox-desc">Pin to the VIP quick-access section on dashboard</span>
+                </span>
+              </label>
+            </div>
+
+            <div class="form-group span-2">
+              <label for="notes" class="form-label">
+                <span>Notes &amp; Relationship Context</span>
+                <span class="label-hint">No page limits!</span>
+              </label>
+              <textarea 
+                id="notes" 
+                name="notes" 
+                class="form-control" 
+                rows="4" 
+                placeholder="Write detailed notes, meeting summaries, preferences, or personal background that would normally get crammed into the paper diary margins..."
+              ></textarea>
+              <span class="form-help-text">Digital notes never run out of space or smudge like paper pages.</span>
+            </div>
+          </div> -->
+
+          <!-- Form Action Buttons -->
+          <div class="form-actions-bar">
+            <div class="form-actions-left">
+              <button type="submit" class="btn btn-primary btn-lg" id="edit-save"> Save Contact</button>
+              <button type="reset" class="btn btn-outline btn-lg"> Clear Fields</button>
+            </div>
+            <a href="contacts.html" class="btn btn-secondary btn-lg">Cancel</a>
+          </div>
+
+        </form>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Delete Confirmation Modal (CSS :target via #delete-modal) -->
+  <aside id="delete-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="delete-dialog-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-warning-icon" aria-hidden="true">&#9888;</div>
+        <div>
+          <h2 id="delete-dialog-title" class="modal-title">Delete Sarah Jenkins?</h2>
+          <p class="text-muted">Permanent record removal</p>
+        </div>
+      </div>
+      <div class="modal-body">
+        <p>Are you sure you want to permanently delete Sarah Jenkins from your digital contact manager?</p>
+        <div class="modal-target-box">
+          <span aria-hidden="true">&#128100;</span>
+          <span>Target: <strong>Sarah Jenkins &bull; Senior Product Designer</strong></span>
+        </div>
+        <p class="form-help-text">
+          Unlike paper diaries where records remain crossed out forever in ink, ContactVault cleanly purges the data.
+        </p>
+      </div>
+      <div class="modal-footer">
+        <a href="#" class="btn btn-secondary">Cancel</a>
+        <a href="contacts.html" class="btn btn-danger">&#128465; Yes, Delete Record</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand-title">
+            <img src="images/logo.svg" alt="ContactVault Logo" class="brand-icon">
+            <span>ContactVault</span>
+          </div>
+          <p class="footer-text">
+            Update and maintain clean, organized records without the physical mess of crossed-out handwriting.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Quick Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Dashboard Home</a></li>
+            <li><a href="contacts.html">All Contacts Directory</a></li>
+            <li><a href="add-contact.html">Add New Contact</a></li>
+            <li><a href="about.html">System Objectives</a></li>
+            <li><a href="help.html">User Guide &amp; FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Active Contact</h3>
+          <ul class="footer-links">
+            <li><a href="contact-details.html">Sarah Jenkins (Profile)</a></li>
+            <li><a href="tel:+15552345678">Call: +1 (555) 234-5678</a></li>
+            <li><a href="mailto:sarah.jenkins@techcorp.io">Email: sarah.jenkins@techcorp.io</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Digital Advantage</h3>
+          <ul class="footer-feature-list">
+            <li>&#10003; <strong>Instant Edits:</strong> Never cross out ink</li>
+            <li>&#10003; <strong>Zero Confusion:</strong> Clean, current data</li>
+            <li>&#10003; <strong>Safe Modals:</strong> Confirmation before delete</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Digital Contact Management System. Built with semantic HTML5 and pure CSS3.</p>
+        <p><a href="help.html">Privacy &amp; Data Safety</a> &bull; <a href="about.html">About the Project</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/edit-contact.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+  <rect width="48" height="48" rx="12" fill="#1e3a8a"/>
+  <!-- Rolodex / Contact Book Card Base -->
+  <rect x="10" y="12" width="28" height="24" rx="4" fill="#ffffff" fill-opacity="0.15"/>
+  <rect x="13" y="15" width="22" height="20" rx="3" fill="#ffffff"/>
+  <!-- Avatar Silhouette inside Card -->
+  <circle cx="24" cy="22" r="3.5" fill="#0d9488"/>
+  <path d="M18 31c0-3.3 2.7-5 6-5s6 1.7 6 5" stroke="#0d9488" stroke-width="2" stroke-linecap="round"/>
+  <!-- Spine Rings / Binder Rings -->
+  <circle cx="9" cy="18" r="2" fill="#14b8a6"/>
+  <circle cx="9" cy="24" r="2" fill="#14b8a6"/>
+  <circle cx="9" cy="30" r="2" fill="#14b8a6"/>
+</svg>
+

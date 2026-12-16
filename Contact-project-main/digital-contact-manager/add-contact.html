@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add New Contact | Digital Contact Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Site Navigation Header -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand" aria-label="Digital Contact Manager Home">
+        <img src="images/logo.svg" alt="ContactVault Logo" class="brand-icon">
+        <span>ContactVault<span class="brand-badge">Digital</span></span>
+      </a>
+
+      <!-- CSS-only Hamburger Menu Checkbox Hack -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span class="hamburger-line"></span>
+      </label>
+
+      <nav class="nav-menu" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="contacts.html" class="nav-link">Contacts</a></li>
+          <li><a href="add-contact.html" class="nav-link active" aria-current="page">Add Contact</a></li>
+          <li><a href="favrouite.html" class="nav-link">Favorite</a></li>
+          <li><a href="help.html" class="nav-link">Help</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a href="contacts.html" class="btn btn-outline btn-sm">View Directory</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="main-content">
+    <div class="container">
+
+      <!-- Breadcrumbs -->
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Dashboard</a>
+        <span class="breadcrumb-separator">/</span>
+        <a href="contacts.html">Contacts</a>
+        <span class="breadcrumb-separator">/</span>
+        <span class="breadcrumb-current">Add New Contact</span>
+      </nav>
+
+      <!-- Form Card Container -->
+      <div class="form-card" id="form-card">
+        <div class="page-header">
+          <h1>Add New Contact</h1>
+          <p class="page-subtitle">Create a clean, centralized digital record with automatic deduplication.</p>
+        </div>
+
+        <!-- Static Duplicate Notification Banner -->
+        <aside class="alert alert-info" role="status">
+          <span class="alert-icon" aria-hidden="true">&#9432;</span>
+          <div>
+            <strong>Smart Duplicate Prevention Active:</strong>
+            <p>
+              Primary and alternate telephone numbers and email addresses are automatically cross-referenced against
+              your 128 existing records. If an identical number is detected, duplicate warnings are flagged to prevent
+              diary-style record fragmentation.
+            </p>
+          </div>
+        </aside>
+
+        <!-- Add Contact Form with HTML5 Validation -->
+        <form method="get" class="contact-form" id="form-handle">
+
+          <!-- Section 1: Basic Information -->
+          <h2 class="form-section-title">&#128100; Basic Information</h2>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="firstName" class="form-label">
+                <span>First Name <span class="required-star">*</span></span>
+                <span class="label-hint">Min 3 letters</span>
+              </label>
+              <input type="text" id="firstName" name="firstName" class="form-control" placeholder="e.g. Eleanor"
+                >
+              <span class="form-help-text d-none" id="alert-fname"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="lastName" class="form-label">
+                <span>Last Name <span class="required-star">*</span></span>
+                <span class="label-hint">Min 3 letters</span>
+              </label>
+              <input type="text" id="lastName" name="lastName" class="form-control" placeholder="e.g. Vance" 
+                >
+              <span class="form-help-text d-none" id="alert-lname"></span>
+            </div>
+          </div>
+
+          <!-- Section 2: Contact Communication Channels -->
+          <h2 class="form-section-title">&#128222; Communication Details</h2>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="primaryPhone" class="form-label">
+                <span>Primary Phone <span class="required-star">*</span></span>
+                <span class="label-hint">10 Digit Mobile number </span>
+              </label>
+              <input type="tel" id="primaryPhone" name="primaryPhone" class="form-control"
+                placeholder="+1 (555) 012-3456">
+              <span class="form-help-text d-none" id="number_alert"></span>
+            </div>
+
+            <!-- <div class="form-group">
+              <label for="altPhone" class="form-label">
+                <span>Alternate Phone</span>
+                <span class="label-hint">Optional</span>
+              </label>
+              <input type="tel" id="altPhone" name="altPhone" class="form-control" placeholder="+1 (555) 987-6543"
+                pattern="[0-9+() -]{7,20}">
+              <span class="form-help-text">Secondary office, home, or fax number</span>
+            </div> -->
+
+            <div class="form-group">
+              <label for="email" class="form-label">
+                <span>Email Address <span class="required-star">*</span></span>
+                <span class="label-hint">Valid email format</span>
+              </label>
+              <input type="text" id="email" name="email" class="form-control" placeholder="eleanor.vance@example.com"
+                required>
+              <span class="form-help-text d-none" id="email_alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="category" class="form-label">
+                <span>Category Group <span class="required-star">*</span></span>
+                <span class="label-hint">For filtering</span>
+              </label>
+              <select id="category" name="category" class="form-control">
+                <!-- <option value="" disabled selected>-- Select Contact Group --</option> -->
+                <option value="work">Work (Colleagues &amp; Teams)</option>
+                <option value="business">Business (Clients &amp; Partners)</option>
+                <option value="family">Family (Relatives &amp; Kin)</option>
+                <option value="friends">Friends (Personal Circle)</option>
+                <option value="other">Other (General Directory)</option>
+              </select>
+              <!-- <span class="form-help-text">Assigns classification tag in directory</span> -->
+            </div>
+          </div>
+
+          <!-- Section 3: Professional & Location Details -->
+          <!-- <h2 class="form-section-title">&#128188; Professional &amp; Location</h2>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="company" class="form-label">
+                <span>Company / Organization</span>
+                <span class="label-hint">Optional</span>
+              </label>
+              <input 
+                type="text" 
+                id="company" 
+                name="company" 
+                class="form-control" 
+                placeholder="e.g. Apex Global Solutions"
+              >
+              <span class="form-help-text">Employer or business entity name</span>
+            </div>
+
+            <div class="form-group">
+              <label for="jobTitle" class="form-label">
+                <span>Job Title / Role</span>
+                <span class="label-hint">Optional</span>
+              </label>
+              <input 
+                type="text" 
+                id="jobTitle" 
+                name="jobTitle" 
+                class="form-control" 
+                placeholder="e.g. Operations Director"
+              >
+              <span class="form-help-text">Position held or professional title</span>
+            </div>
+
+            <div class="form-group">
+              <label for="address" class="form-label">
+                <span>Street Address</span>
+                <span class="label-hint">Optional</span>
+              </label>
+              <input 
+                type="text" 
+                id="address" 
+                name="address" 
+                class="form-control" 
+                placeholder="e.g. 100 Pine Street, Suite 500"
+              >
+              <span class="form-help-text">Physical or mailing address</span>
+            </div>
+
+            <div class="form-group">
+              <label for="city" class="form-label">
+                <span>City &amp; State</span>
+                <span class="label-hint">Optional</span>
+              </label>
+              <input 
+                type="text" 
+                id="city" 
+                name="city" 
+                class="form-control" 
+                placeholder="e.g. San Francisco, CA"
+              >
+              <span class="form-help-text">Municipality and region</span>
+            </div>
+
+            <div class="form-group">
+              <label for="birthday" class="form-label">
+                <span>Birthday / Anniversary</span>
+                <span class="label-hint">Optional</span>
+              </label>
+              <input 
+                type="date" 
+                id="birthday" 
+                name="birthday" 
+                class="form-control"
+              >
+              <span class="form-help-text">Important calendar reminder date</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">
+                <span>Favorite Status</span>
+                <span class="label-hint">VIP Pin</span>
+              </label>
+              <label class="checkbox-card" for="isFavorite">
+                <input type="checkbox" id="isFavorite" name="isFavorite" class="custom-checkbox">
+                <span class="checkbox-text">
+                  <span class="checkbox-title">Mark as Starred Favorite</span>
+                  <span class="checkbox-desc">Pin to the VIP quick-access section on dashboard</span>
+                </span>
+              </label>
+            </div>
+
+            <div class="form-group span-2">
+              <label for="notes" class="form-label">
+                <span>Notes &amp; Relationship Context</span>
+                <span class="label-hint">No page limits!</span>
+              </label>
+              <textarea 
+                id="notes" 
+                name="notes" 
+                class="form-control" 
+                rows="4" 
+                placeholder="Write detailed notes, meeting summaries, preferences, or personal background that would normally get crammed into the paper diary margins..."
+              ></textarea>
+              <span class="form-help-text">Digital notes never run out of space or smudge like paper pages.</span>
+            </div>
+          </div> -->
+
+          <!-- Form Action Buttons -->
+          <div class="form-actions-bar">
+            <div class="form-actions-left">
+              <button type="submit" class="btn btn-primary btn-lg"> Save Contact</button>
+              <button type="reset" class="btn btn-outline btn-lg"> Clear Fields</button>
+            </div>
+            <a href="contacts.html" class="btn btn-secondary btn-lg">Cancel</a>
+          </div>
+
+        </form>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand-title">
+            <img src="images/logo.svg" alt="ContactVault Logo" class="brand-icon">
+            <span>ContactVault</span>
+          </div>
+          <p class="footer-text">
+            Centralized contact management system. Form validation ensures every record is structured accurately without
+            messy diary edits.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Quick Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Dashboard Home</a></li>
+            <li><a href="contacts.html">All Contacts Directory</a></li>
+            <li><a href="add-contact.html">Add New Contact</a></li>
+            <li><a href="about.html">System Objectives</a></li>
+            <li><a href="help.html">User Guide &amp; FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Form Features</h3>
+          <ul class="footer-links">
+            <li><a href="help.html#faq">HTML5 Validation</a></li>
+            <li><a href="help.html#faq">Duplicate Checking</a></li>
+            <li><a href="help.html#faq">Category Tagging</a></li>
+            <li><a href="help.html#faq">Unlimited Notes</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Data Integrity</h3>
+          <ul class="footer-feature-list">
+            <li>&#10003; <strong>Required Fields:</strong> Guarantees key info</li>
+            <li>&#10003; <strong>Standard Format:</strong> Consistent phones</li>
+            <li>&#10003; <strong>Fast Entry:</strong> Tab-indexed inputs</li>
+            <li>&#10003; <strong>Clean Records:</strong> No pencil marks</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Digital Contact Management System. Built with semantic HTML5 and pure CSS3.</p>
+        <p><a href="help.html">Privacy &amp; Data Safety</a> &bull; <a href="about.html">About the Project</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/add-contact.js"></script>
+
+</body>
+
+</html>

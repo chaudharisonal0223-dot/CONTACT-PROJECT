@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 360" width="540" height="360" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Illustration Background Shape -->
+  <rect x="10" y="10" width="520" height="340" rx="20" fill="url(#bgGrad)"/>
+  
+  <!-- Subtle decorative grid dots -->
+  <circle cx="50" cy="50" r="2" fill="#3b82f6" fill-opacity="0.4"/>
+  <circle cx="80" cy="50" r="2" fill="#3b82f6" fill-opacity="0.4"/>
+  <circle cx="110" cy="50" r="2" fill="#3b82f6" fill-opacity="0.4"/>
+  <circle cx="50" cy="80" r="2" fill="#3b82f6" fill-opacity="0.4"/>
+  <circle cx="80" cy="80" r="2" fill="#3b82f6" fill-opacity="0.4"/>
+  <circle cx="110" cy="80" r="2" fill="#3b82f6" fill-opacity="0.4"/>
+
+  <!-- Left: The Old Paper Diary (tilted, messy, smudged) -->
+  <g transform="translate(60, 80) rotate(-6)">
+    <!-- Diary cover -->
+    <rect x="0" y="0" width="150" height="200" rx="6" fill="#78350f"/>
+    <!-- Diary pages edge -->
+    <rect x="8" y="4" width="140" height="192" rx="4" fill="#fef3c7"/>
+    <!-- Page lines -->
+    <line x1="24" y1="36" x2="132" y2="36" stroke="#d97706" stroke-width="2" stroke-dasharray="4 2"/>
+    <line x1="24" y1="56" x2="132" y2="56" stroke="#cbd5e1" stroke-width="1.5"/>
+    <line x1="24" y1="76" x2="132" y2="76" stroke="#cbd5e1" stroke-width="1.5"/>
+    <!-- Crossed out scribbles -->
+    <line x1="24" y1="96" x2="120" y2="96" stroke="#ef4444" stroke-width="1.5"/>
+    <line x1="20" y1="94" x2="124" y2="98" stroke="#ef4444" stroke-width="2"/>
+    <line x1="24" y1="116" x2="110" y2="116" stroke="#cbd5e1" stroke-width="1.5"/>
+    <line x1="24" y1="136" x2="126" y2="136" stroke="#cbd5e1" stroke-width="1.5"/>
+    <!-- Ink blot -->
+    <circle cx="100" cy="145" r="8" fill="#1e293b" fill-opacity="0.7"/>
+    <!-- Torn corner -->
+    <path d="M136 4 L148 16 L136 16 Z" fill="#b45309"/>
+    <!-- Tag label -->
+    <rect x="24" y="165" width="60" height="18" rx="4" fill="#fee2e2"/>
+    <text x="32" y="178" font-family="sans-serif" font-size="10" font-weight="bold" fill="#dc2626">Paper Diary</text>
+  </g>
+
+  <!-- Center: Evolution Arrow -->
+  <g transform="translate(225, 160)">
+    <circle cx="20" cy="20" r="24" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+    <path d="M12 20h16M22 14l6 6-6 6" stroke="#14b8a6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Right: Modern Digital Contact Hub Card (clean, structured, vibrant) -->
+  <g transform="translate(285, 55)" filter="url(#cardShadow)">
+    <!-- Main Card Body -->
+    <rect x="0" y="0" width="195" height="250" rx="14" fill="url(#cardGrad)"/>
+    
+    <!-- Card Header / Avatar -->
+    <rect x="0" y="0" width="195" height="70" rx="14" fill="url(#accentGrad)"/>
+    <circle cx="97.5" cy="70" r="24" fill="#ffffff"/>
+    <circle cx="97.5" cy="70" r="21" fill="#1e3a8a"/>
+    <text x="97.5" y="76" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">SJ</text>
+
+    <!-- Contact Info -->
+    <text x="97.5" y="110" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0f172a" text-anchor="middle">Sarah Jenkins</text>
+    <text x="97.5" y="125" font-family="sans-serif" font-size="10" fill="#64748b" text-anchor="middle">Lead Product Designer</text>
+    
+    <!-- Category Pill -->
+    <rect x="72.5" y="134" width="50" height="16" rx="8" fill="#dbeafe"/>
+    <text x="97.5" y="145" font-family="sans-serif" font-size="9" font-weight="bold" fill="#1d4ed8" text-anchor="middle">WORK</text>
+
+    <!-- Details Box -->
+    <rect x="15" y="158" width="165" height="42" rx="8" fill="#f1f5f9"/>
+    <!-- Phone row -->
+    <circle cx="28" cy="171" r="5" fill="#0d9488"/>
+    <text x="38" y="174" font-family="sans-serif" font-size="9" fill="#334155">+1 (555) 234-5678</text>
+    <!-- Email row -->
+    <circle cx="28" cy="189" r="5" fill="#3b82f6"/>
+    <text x="38" y="192" font-family="sans-serif" font-size="9" fill="#334155">sarah.j@techcorp.io</text>
+
+    <!-- Quick action buttons -->
+    <rect x="15" y="210" width="76" height="24" rx="6" fill="#0d9488"/>
+    <text x="53" y="226" font-family="sans-serif" font-size="9" font-weight="bold" fill="#ffffff" text-anchor="middle">Call</text>
+    
+    <rect x="104" y="210" width="76" height="24" rx="6" fill="#1e3a8a"/>
+    <text x="142" y="226" font-family="sans-serif" font-size="9" font-weight="bold" fill="#ffffff" text-anchor="middle">Email</text>
+  </g>
+</svg>
+

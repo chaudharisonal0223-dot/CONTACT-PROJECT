@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Contacts Directory | Digital Contact Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Site Navigation Header -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand" aria-label="Digital Contact Manager Home">
+        <img src="images/logo.svg" alt="ContactVault Logo" class="brand-icon">
+        <span>ContactVault<span class="brand-badge">Digital</span></span>
+      </a>
+
+      <!-- CSS-only Hamburger Menu Checkbox Hack -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span class="hamburger-line"></span>
+      </label>
+
+      <nav class="nav-menu" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="contacts.html" class="nav-link active" aria-current="page">Contacts</a></li>
+          <li><a href="add-contact.html" class="nav-link">Add Contact</a></li>
+         <li><a href="favrouite.html" class="nav-link">Favorite</a></li>
+          <li><a href="help.html" class="nav-link">Help</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a href="add-contact.html" class="btn btn-accent btn-sm">+ New Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="main-content">
+    <div class="container">
+
+      <!-- Breadcrumbs -->
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Dashboard</a>
+        <span class="breadcrumb-separator">/</span>
+        <span class="breadcrumb-current">All Contacts Directory</span>
+      </nav>
+
+      <!-- Page Header -->
+      <div class="page-header">
+        <div class="page-header-row">
+          <div>
+            <h1>All Contacts Directory</h1>
+            <p class="page-subtitle">Search, organize, and manage 128 contacts migrated from your paper diary.</p>
+          </div>
+          <div>
+            <a href="add-contact.html" class="btn btn-primary">+ Add New Contact</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contacts View Container (wraps search, filters, and cards for CSS :has() queries) -->
+      <div class="contacts-view">
+
+        <!-- Search Bar & Category Filter Toolbar -->
+        <section class="contacts-toolbar" aria-label="Contact filters and search">
+          <!-- HTML Search Form (GET method) -->
+          <form action="contacts.html" method="get" class="search-form" role="search">
+            <div class="search-input-wrapper">
+              <span class="search-icon" aria-hidden="true">&#128269;</span>
+              <input 
+                type="search" 
+                name="q" 
+                class="search-input" 
+                placeholder="Search by name, phone number, email, or company..." 
+                aria-label="Search contacts"
+                id="search-contact"
+              >
+            </div>
+            <button type="submit" class="btn btn-primary">Search</button>
+            <a href="contacts.html" class="btn btn-secondary">Reset</a>
+          </form>
+
+          <!-- CSS-only Category Filter with Hidden Radio Buttons + :has() -->
+          <div class="filter-wrapper">
+            <input type="radio" name="cat-filter" id="filter-all" class="filter-radio" checked>
+            <input type="radio" name="cat-filter" id="filter-family" class="filter-radio">
+            <input type="radio" name="cat-filter" id="filter-friends" class="filter-radio">
+            <input type="radio" name="cat-filter" id="filter-work" class="filter-radio">
+            <input type="radio" name="cat-filter" id="filter-business" class="filter-radio">
+
+            <div class="filter-pills" role="radiogroup" aria-label="Filter contacts by category">
+              <label for="filter-all" class="filter-pill">
+                <span>All Contacts</span>
+                <span class="filter-pill-count">12</span>
+              </label>
+              <label for="filter-family" class="filter-pill">
+                <span>Family</span>
+                <span class="filter-pill-count">3</span>
+              </label>
+              <label for="filter-friends" class="filter-pill">
+                <span>Friends</span>
+                <span class="filter-pill-count">3</span>
+              </label>
+              <label for="filter-work" class="filter-pill">
+                <span>Work</span>
+                <span class="filter-pill-count">3</span>
+              </label>
+              <label for="filter-business" class="filter-pill">
+                <span>Business</span>
+                <span class="filter-pill-count">3</span>
+              </label>
+            </div>
+          </div>
+        </section>
+
+        <!-- A-Z Alphabet Quick-Jump Bar -->
+        <!-- <nav class="alphabet-jump-bar" aria-label="Alphabetical quick jump">
+          <a href="#alpha-a" class="alphabet-jump-link">A</a>
+          <span class="alphabet-jump-link disabled">B</span>
+          <a href="#alpha-c" class="alphabet-jump-link">C</a>
+          <a href="#alpha-d" class="alphabet-jump-link">D</a>
+          <a href="#alpha-e" class="alphabet-jump-link">E</a>
+          <span class="alphabet-jump-link disabled">F</span>
+          <span class="alphabet-jump-link disabled">G</span>
+          <a href="#alpha-h" class="alphabet-jump-link">H</a>
+          <span class="alphabet-jump-link disabled">I</span>
+          <a href="#alpha-j" class="alphabet-jump-link">J</a>
+          <span class="alphabet-jump-link disabled">K</span>
+          <span class="alphabet-jump-link disabled">L</span>
+          <a href="#alpha-m" class="alphabet-jump-link">M</a>
+          <span class="alphabet-jump-link disabled">N</span>
+          <span class="alphabet-jump-link disabled">O</span>
+          <span class="alphabet-jump-link disabled">P</span>
+          <span class="alphabet-jump-link disabled">Q</span>
+          <a href="#alpha-r" class="alphabet-jump-link">R</a>
+          <a href="#alpha-s" class="alphabet-jump-link">S</a>
+          <a href="#alpha-t" class="alphabet-jump-link">T</a>
+          <span class="alphabet-jump-link disabled">U</span>
+          <a href="#alpha-v" class="alphabet-jump-link">V</a>
+          <a href="#alpha-w" class="alphabet-jump-link">W</a>
+          <span class="alphabet-jump-link disabled">X</span>
+          <span class="alphabet-jump-link disabled">Y</span>
+          <span class="alphabet-jump-link disabled">Z</span>
+        </nav> -->
+
+        <!-- Alphabet Group A -->
+        <section id="alpha-a" class="alphabet-anchor-section">
+
+          <div class="contacts-grid" id="contact-container">
+            <!-- Contact 1: Amanda Brooks (Family) -->
+            <!-- <article class="contact-card" data-category="family">
+              <div class="card-header-bar">
+                <div class="avatar-wrapper">
+                  <div class="avatar-circle avatar-purple">AB</div>
+                  <span class="favorite-star-indicator" title="Starred Favorite">&#9733;</span>
+                </div>
+                <div class="card-badges">
+                  <span class="badge badge-family">Family</span>
+                </div>
+              </div>
+              <div class="card-body">
+                <h3 class="contact-name"><a href="contact-details.html">Amanda Brooks</a></h3>
+                <p class="contact-role">Cousin Amanda &bull; Austin, TX</p>
+                <div class="contact-meta-list">
+                  <div class="contact-meta-item">
+                    <span class="meta-icon">&#128222;</span>
+                    <a href="tel:+15551122334">+1 (555) 112-2334</a>
+                  </div>
+                  <div class="contact-meta-item">
+                    <span class="meta-icon">&#9993;</span>
+                    <a href="mailto:amanda.brooks@familyhub.org">amanda.brooks@familyhub.org</a>
+                  </div>
+                </div>
+              </div>
+              <div class="card-actions">
+                <div class="card-actions-left">
+                  <a href="contact-details.html" class="btn btn-secondary btn-sm">View</a>
+                  <a href="edit-contact.html" class="btn btn-secondary btn-sm">Edit</a>
+                </div>
+                <a href="#delete-modal" class="btn btn-danger-outline btn-sm">Delete</a>
+              </div>
+            </article> -->
+          </div>
+        </section>
+
+        
+
+      <!-- Pagination UI (Static) -->
+      <nav class="pagination-wrapper" aria-label="Directory pagination">
+        <div class="pagination-info">
+          Showing <strong>1&ndash;12</strong> of <strong>128</strong> total contacts
+        </div>
+        <div class="pagination-controls">
+          <a href="contacts.html" class="page-btn disabled" aria-disabled="true">&laquo; Prev</a>
+          <a href="contacts.html" class="page-btn active" aria-current="page">1</a>
+          <a href="contacts.html" class="page-btn">2</a>
+          <a href="contacts.html" class="page-btn">3</a>
+          <a href="contacts.html" class="page-btn">Next &raquo;</a>
+        </div>
+      </nav>
+
+    </div>
+  </main>
+
+  <!-- Delete Confirmation Modal (Triggered by CSS :target via #delete-modal) -->
+  <aside id="delete-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="delete-dialog-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-warning-icon" aria-hidden="true">&#9888;</div>
+        <div>
+          <h2 id="delete-dialog-title" class="modal-title">Confirm Delete</h2>
+          <p class="text-muted">Permanent contact removal</p>
+        </div>
+      </div>
+      <div class="modal-body">
+        <p>Are you sure you want to delete this contact from your digital directory?</p>
+        <div class="modal-target-box">
+          <span aria-hidden="true">&#128100;</span>
+          <span>Selected Record: <strong id="delete_name"></strong></span>
+        </div>
+        <p class="form-help-text">
+          In a physical diary, deleting means messy crossed-out ink and confusion. In ContactVault, records are cleanly and safely removed.
+        </p>
+      </div>
+      <div class="modal-footer">
+        <!-- Clicking Cancel links to # which resets the URL hash, closing the modal -->
+        <a href="#" class="btn btn-secondary">Cancel</a>
+        <a href="contacts.html" class="btn btn-danger" id="modal-delete-btn">&#128465; Confirm Delete</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand-title">
+            <img src="images/logo.svg" alt="ContactVault Logo" class="brand-icon">
+            <span>ContactVault</span>
+          </div>
+          <p class="footer-text">
+            Centralized, searchable, and accessible contact directory. Built to eliminate paper diary chaos.
+          </p>
+          <p class="footer-text">
+            <strong>Pure HTML5 &amp; CSS3</strong> &bull; Zero JavaScript &bull; Clean semantic markup.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Quick Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Dashboard Home</a></li>
+            <li><a href="contacts.html">All Contacts Directory</a></li>
+            <li><a href="add-contact.html">Add New Contact</a></li>
+            <li><a href="about.html">System Objectives</a></li>
+            <li><a href="help.html">User Guide &amp; FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Categories</h3>
+          <ul class="footer-links">
+            <li><a href="contacts.html">Work Contacts (3)</a></li>
+            <li><a href="contacts.html">Family Records (3)</a></li>
+            <li><a href="contacts.html">Friends Circle (3)</a></li>
+            <li><a href="contacts.html">Business Partners (3)</a></li>
+            <li><a href="contacts.html">Starred Favorites</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Instant Capabilities</h3>
+          <ul class="footer-feature-list">
+            <li>&#10003; <strong>A-Z Quick Jump:</strong> Fast letter indexing</li>
+            <li>&#10003; <strong>Pure CSS Filter:</strong> Category isolation</li>
+            <li>&#10003; <strong>Target Modals:</strong> Safe delete dialogs</li>
+            <li>&#10003; <strong>Click-To-Call:</strong> Direct device dialing</li>
+            <li>&#10003; <strong>Responsive:</strong> Desktop &amp; mobile ready</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Digital Contact Management System. Built with semantic HTML5 and pure CSS3.</p>
+        <p><a href="help.html">Privacy &amp; Data Safety</a> &bull; <a href="about.html">About the Project</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/favrouite.js"></script>
+
+</body>
+</html>
+

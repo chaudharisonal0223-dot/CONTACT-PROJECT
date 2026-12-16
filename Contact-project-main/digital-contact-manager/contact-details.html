@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Profile: Sarah Jenkins | Digital Contact Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Site Navigation Header -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand" aria-label="Digital Contact Manager Home">
+        <img src="images/logo.svg" alt="ContactVault Logo" class="brand-icon">
+        <span>ContactVault<span class="brand-badge">Digital</span></span>
+      </a>
+
+      <!-- CSS-only Hamburger Menu Checkbox Hack -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span class="hamburger-line"></span>
+      </label>
+
+      <nav class="nav-menu" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="contacts.html" class="nav-link active">Contacts</a></li>
+          <li><a href="add-contact.html" class="nav-link">Add Contact</a></li>
+          <li><a href="favrouite.html" class="nav-link">Favorite</a></li>
+          <li><a href="help.html" class="nav-link">Help</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a href="edit-contact.html" class="btn btn-primary btn-sm">&#9998; Edit Record</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="main-content">
+    <div class="container">
+
+      <!-- Breadcrumbs -->
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Dashboard</a>
+        <span class="breadcrumb-separator">/</span>
+        <a href="contacts.html">Contacts</a>
+        <span class="breadcrumb-separator">/</span>
+        <span class="breadcrumb-current">Sarah Jenkins</span>
+      </nav>
+
+      <div class="profile-container">
+
+        <!-- Large Profile Card -->
+        <article class="profile-card">
+          <!-- Profile Cover Gradient -->
+          <div class="profile-cover"></div>
+
+          <!-- Header Content & Avatar -->
+          <div class="profile-header-content">
+            <div class="profile-avatar-row">
+              <div class="profile-avatar-large avatar-teal">SJ</div>
+              <div class="profile-main-info">
+                <h1 class="profile-name">
+                  <span>Sarah Jenkins</span>
+                  <span class="badge badge-star" title="Starred Favorite">&#9733; Favorite</span>
+                  <span class="badge badge-work">Work</span>
+                </h1>
+                <p class="profile-title-company">
+                  <span>Senior Product Designer</span>
+                  <span>&bull;</span>
+                  <strong>TechCorp Global</strong>
+                </p>
+              </div>
+            </div>
+            <div>
+              <span class="text-muted">Record ID: #CNT-0104</span>
+            </div>
+          </div>
+
+          <!-- Profile Action Toolbar -->
+          <div class="profile-toolbar">
+            <div class="profile-toolbar-group">
+              <!-- Direct Communication Buttons -->
+              <a href="tel:+15552345678" class="btn btn-primary btn-lg">&#128222; Call Primary</a>
+              <a href="mailto:sarah.jenkins@techcorp.io" class="btn btn-accent btn-lg">&#9993; Send Email</a>
+            </div>
+            <div class="profile-toolbar-group">
+              <a href="edit-contact.html" class="btn btn-secondary btn-lg">&#9998; Edit Profile</a>
+              <a href="#delete-modal" class="btn btn-danger-outline btn-lg">&#128465; Delete</a>
+              <a href="contacts.html" class="btn btn-outline btn-lg">&larr; Back to Directory</a>
+            </div>
+          </div>
+
+          <!-- Detailed Information Grid -->
+          <div class="profile-details-grid">
+
+            <!-- Section 1: Contact Methods -->
+            <div class="profile-detail-card">
+              <h2 class="detail-card-title">&#128222; Contact Methods</h2>
+              <div class="detail-row-list">
+                <div class="detail-row">
+                  <span class="detail-label">Primary Mobile Phone</span>
+                  <span class="detail-value">
+                    <a href="tel:+15552345678">+1 (555) 234-5678</a>
+                    <span class="badge badge-pill">Mobile</span>
+                  </span>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Alternate / Office Phone</span>
+                  <span class="detail-value">
+                    <a href="tel:+15558765432">+1 (555) 876-5432</a>
+                    <span class="badge badge-pill">Work Direct</span>
+                  </span>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Email Address</span>
+                  <span class="detail-value">
+                    <a href="mailto:sarah.jenkins@techcorp.io">sarah.jenkins@techcorp.io</a>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Section 2: Work & Affiliation -->
+            <div class="profile-detail-card">
+              <h2 class="detail-card-title">&#128188; Work &amp; Affiliation</h2>
+              <div class="detail-row-list">
+                <div class="detail-row">
+                  <span class="detail-label">Company Name</span>
+                  <span class="detail-value">TechCorp Global</span>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Job Title</span>
+                  <span class="detail-value">Senior Product Designer</span>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Organizational Category</span>
+                  <span class="detail-value">
+                    <span class="badge badge-work">Work Contact</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Section 3: Location & Dates -->
+            <div class="profile-detail-card">
+              <h2 class="detail-card-title">&#128205; Location &amp; Dates</h2>
+              <div class="detail-row-list">
+                <div class="detail-row">
+                  <span class="detail-label">Office Address</span>
+                  <span class="detail-value">742 Innovation Way, Tower B</span>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">City, State &amp; Zip</span>
+                  <span class="detail-value">Seattle, WA 98101</span>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Birthday</span>
+                  <span class="detail-value">&#127874; June 15, 1990 (Gemini)</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Section 4: System Record Meta -->
+            <div class="profile-detail-card">
+              <h2 class="detail-card-title">&#9881; System Record Info</h2>
+              <div class="detail-row-list">
+                <div class="detail-row">
+                  <span class="detail-label">Original Diary Import</span>
+                  <span class="detail-value">October 14, 2025</span>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Last Updated</span>
+                  <span class="detail-value">&#10003; 2 weeks ago</span>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Deduplication Status</span>
+                  <span class="detail-value text-muted">&#10003; Verified Unique (No Duplicates)</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Section 5: Relationship Notes Box -->
+            <div class="notes-showcase">
+              <div class="notes-header">
+                <h2 class="detail-card-title">&#128221; Notes &amp; Relationship Context</h2>
+                <span class="notes-contrast-badge">Digitally Preserved</span>
+              </div>
+              <p class="notes-body">
+                Key design lead for our joint mobile application redesign. Prefers email for project documentation and direct phone calls for urgent reviews. Met at the UX Design Summit 2024 in San Francisco. Next quarterly review sync scheduled for Q3.
+              </p>
+            </div>
+
+          </div>
+        </article>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Delete Confirmation Modal (CSS :target via #delete-modal) -->
+  <aside id="delete-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="delete-dialog-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-warning-icon" aria-hidden="true">&#9888;</div>
+        <div>
+          <h2 id="delete-dialog-title" class="modal-title">Delete Sarah Jenkins?</h2>
+          <p class="text-muted">Permanent contact removal</p>
+        </div>
+      </div>
+      <div class="modal-body">
+        <p>Are you sure you want to delete Sarah Jenkins from your digital directory?</p>
+        <div class="modal-target-box">
+          <span aria-hidden="true">&#128100;</span>
+          <span>Record: <strong>Sarah Jenkins (Senior Product Designer)</strong></span>
+        </div>
+        <p class="form-help-text">
+          Once deleted, this record will be permanently purged from your directory.
+        </p>
+      </div>
+      <div class="modal-footer">
+        <a href="#" class="btn btn-secondary">Cancel</a>
+        <a href="contacts.html" class="btn btn-danger">&#128465; Confirm Delete</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand-title">
+            <img src="images/logo.svg" alt="ContactVault Logo" class="brand-icon">
+            <span>ContactVault</span>
+          </div>
+          <p class="footer-text">
+            Clean, detailed contact profiles with 1-click calling, emailing, and editing capabilities.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Quick Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Dashboard Home</a></li>
+            <li><a href="contacts.html">All Contacts Directory</a></li>
+            <li><a href="add-contact.html">Add New Contact</a></li>
+            <li><a href="about.html">System Objectives</a></li>
+            <li><a href="help.html">User Guide &amp; FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Contact Actions</h3>
+          <ul class="footer-links">
+            <li><a href="tel:+15552345678">Call Sarah: (555) 234-5678</a></li>
+            <li><a href="mailto:sarah.jenkins@techcorp.io">Email: sarah.jenkins@techcorp.io</a></li>
+            <li><a href="edit-contact.html">Edit Sarah's Information</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Centralized Profile</h3>
+          <ul class="footer-feature-list">
+            <li>&#10003; <strong>Click-To-Call:</strong> Native `tel:` integration</li>
+            <li>&#10003; <strong>Click-To-Email:</strong> Native `mailto:` protocol</li>
+            <li>&#10003; <strong>Structured Notes:</strong> Uncapped memory</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Digital Contact Management System. Built with semantic HTML5 and pure CSS3.</p>
+        <p><a href="help.html">Privacy &amp; Data Safety</a> &bull; <a href="about.html">About the Project</a></p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
+
